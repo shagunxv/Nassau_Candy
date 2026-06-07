@@ -13,3 +13,8 @@ This project predicts shipping lead time and recommends factory reassignments fo
 ## Run
 
 streamlit run app.py
+
+
+## Deployed app link
+
+https://7ea53p7fze8uk9pgfzv2cg.streamlit.app/
